@@ -220,6 +220,16 @@ with st.sidebar:
         unsafe_allow_html=True
     )
     user = st.text_input(translations["name_prompt"], key="chat_user_name", placeholder="Ваше ім'я")
+    
+    # Display personalized greeting when user enters their name
+    if user.strip():
+        st.markdown(
+            f"<div style='padding: 10px; background-color: rgba(33, 150, 243, 0.1); border-radius: 5px; margin-bottom: 10px;'>"
+            f"<p style='color: #2196F3; font-weight: bold; margin: 0;'>{translations['personal_greeting']}, {user}! 👋</p>"
+            f"</div>",
+            unsafe_allow_html=True
+        )
+    
     message = st.text_input(translations["message_prompt"], key="chat_user_message", placeholder="Введіть повідомлення")
     if st.button(translations["send_button_chat"], key="chat_send_button"):
         if user.strip() and message.strip():

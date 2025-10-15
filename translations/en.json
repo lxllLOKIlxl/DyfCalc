@@ -58,5 +58,6 @@
     "add_idea_button": "Add idea",
     "idea_added_success": "Thank you! Your idea has been added.",
     "idea_add_error": "Could not save the idea.",
-    "write_idea_warning": "Please write text before adding."
+    "write_idea_warning": "Please write text before adding.",
+    "personal_greeting": "Hello"
 }
