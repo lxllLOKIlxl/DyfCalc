@@ -58,5 +58,6 @@
     "add_idea_button": "Додати ідею",
     "idea_added_success": "Дякуємо! Ваша ідея додана.",
     "idea_add_error": "Не вдалося зберегти ідею.",
-    "write_idea_warning": "Будь ласка, напишіть текст перед додаванням."
+    "write_idea_warning": "Будь ласка, напишіть текст перед додаванням.",
+    "personal_greeting": "Привіт"
 }
